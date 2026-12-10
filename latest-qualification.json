@@ -1,0 +1,8 @@
+{
+    "version":  "v0.2.0-preview",
+    "local_tests_passed":  16,
+    "private_release_verified":  true,
+    "release_assets_digest_verified":  2,
+    "scope":  "Optional ReportLab and pypdf integration generates a five-page evaluation PDF (cover, contents, three sections). Page count and section order verified; all pages rasterized and visually inspected, final PDF digest unchanged after regression fix. ASCII synthetic content only; no recipe or AI generation.",
+    "commercial_ready":  false
+}

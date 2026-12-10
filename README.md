@@ -1,6 +1,6 @@
 # HEX4D415A | AI Book Factory
 
-**Private evaluation preview — v0.1.0-preview**
+**Private evaluation preview - v0.2.0-preview**
 
 Offline structured book proof assembly and review consistency checks.
 
@@ -10,7 +10,7 @@ Offline structured book proof assembly and review consistency checks.
 | Planned pricing | USD 199 / workstation / specified major version |
 | Proprietary integration | Private |
 | Preview runtime | Python 3.12; standard library only |
-| Evidence | Twelve local integration tests; synthetic HTML proof |
+| Evidence | 16 local tests; latest qualification evidence |
 
 ## Verified preview capabilities
 
@@ -30,3 +30,8 @@ Offline structured book proof assembly and review consistency checks.
 ## Before commercial availability
 
 PDF generation and rendering, model integration and licensing, real-world publishing QA, reviewer authentication, asset rights, installer, independent security review, final commercial terms and verified payment/delivery remain pending. The preview is not a complete AI book generator. Planned pricing is not a checkout offer. Public issues are for non-confidential product questions only.
+## Latest qualification: v0.2.0-preview
+
+Optional ReportLab and pypdf integration generates a five-page evaluation PDF (cover, contents, three sections). Page count and section order verified; all pages rasterized and visually inspected, final PDF digest unchanged after regression fix. ASCII synthetic content only; no recipe or AI generation.
+
+[Qualification summary](latest-qualification.json). Private release verified; not available for purchase.
