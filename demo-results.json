@@ -1,0 +1,24 @@
+{
+    "version":  "0.1.0-preview",
+    "page_count":  3,
+    "toc_entries":  3,
+    "pages":  [
+                  {
+                      "id":  "sample-1",
+                      "page_sha256":  "74d315a572e01a8cecd7e7d1ace8735516757f425bcd019e396b1d1e5f0016ce"
+                  },
+                  {
+                      "id":  "sample-2",
+                      "page_sha256":  "f4e41474c3d8985cda9a93968c6a11d327279266ee37a5c285b599848873b1be"
+                  },
+                  {
+                      "id":  "sample-3",
+                      "page_sha256":  "188745a6e4f7f3ce961839a7dfeb45e8f4f41de0b6238dc9b10f2a21e31840b0"
+                  }
+              ],
+    "proof_sha256":  "52283ede15254e8bf4513c8071a7e71a11dbfb257f5eded2a4c8753a354a427d",
+    "commercial_release":  false,
+    "format":  "HTML evaluation proof",
+    "human_review_required":  true,
+    "fixture":  "synthetic"
+}

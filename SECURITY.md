@@ -1,0 +1,1 @@
+Public documentation and synthetic evidence only. Never submit private manuscripts, credentials or confidential review records to issues.
