@@ -35,3 +35,9 @@ PDF generation and rendering, model integration and licensing, real-world publis
 Optional ReportLab and pypdf integration generates a five-page evaluation PDF (cover, contents, three sections). Page count and section order verified; all pages rasterized and visually inspected, final PDF digest unchanged after regression fix. ASCII synthetic content only; no recipe or AI generation.
 
 [Qualification summary](latest-qualification.json). Private release verified; not available for purchase.
+
+## Licensing inquiries - email first
+
+[Request a licensing quotation or evaluation](mailto:hex4d415a@gmail.com?subject=Licensing%20inquiry%20-%20AI%20Book%20Factory&body=Hello%20HEX4D415A%2C%0D%0A%0D%0AI%20am%20interested%20in%20AI%20Book%20Factory.%0D%0AOrganization%3A%0D%0ACountry%3A%0D%0AOperating%20system%3A%0D%0AIntended%20use%3A%0D%0A%0D%0APlease%20confirm%20evaluation%20availability%20and%20licensing%20terms.) - **hex4d415a@gmail.com**.
+
+Email is the official inquiry and quotation channel. Availability, scope, price and license are confirmed individually. After a product is approved for sale and the terms accepted, private bank-transfer instructions may be provided by email, subject to account eligibility. No checkout, card payment, public banking details or advance payment for unavailable previews. Approved delivery is arranged privately after actual settlement is confirmed. Current evaluation status and limitations above remain unchanged.
